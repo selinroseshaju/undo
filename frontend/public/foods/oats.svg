@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#eef5fc"/>
+  <circle cx="160" cy="90" r="64" fill="#ffffff" stroke="#dce7f2" stroke-width="3"/>
+  <circle cx="160" cy="90" r="50" fill="#f7eedc"/>
+  <circle cx="145" cy="82" r="10" fill="#e6cfa8"/><circle cx="172" cy="86" r="11" fill="#e6cfa8"/><circle cx="158" cy="102" r="9" fill="#e6cfa8"/>
+  <ellipse cx="148" cy="74" rx="7" ry="4" fill="#8b5e3c" transform="rotate(-20 148 74)"/>
+  <ellipse cx="176" cy="98" rx="7" ry="4" fill="#8b5e3c" transform="rotate(25 176 98)"/>
+  <circle cx="164" cy="74" r="5" fill="#e11d48"/><circle cx="144" cy="98" r="5" fill="#1d4ed8"/>
+  <text x="160" y="168" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#334155">Warm Oats &amp; Nuts Bowl</text>
+</svg>

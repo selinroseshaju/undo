@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#eef5fc"/>
+  <circle cx="160" cy="88" r="64" fill="#ffffff" stroke="#dce7f2" stroke-width="3"/>
+  <rect x="122" y="68" width="76" height="32" rx="14" fill="#d97706" opacity="0.85"/>
+  <line x1="138" y1="68" x2="138" y2="100" stroke="#fff7ed" stroke-width="2"/>
+  <line x1="160" y1="68" x2="160" y2="100" stroke="#fff7ed" stroke-width="2"/>
+  <line x1="182" y1="68" x2="182" y2="100" stroke="#fff7ed" stroke-width="2"/>
+  <circle cx="140" cy="115" r="8" fill="#65a30d"/><circle cx="162" cy="118" r="8" fill="#ef4444" opacity="0.8"/><circle cx="182" cy="114" r="7" fill="#84cc16"/>
+  <text x="160" y="168" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#334155">Herb Chicken &amp; Veggies</text>
+</svg>

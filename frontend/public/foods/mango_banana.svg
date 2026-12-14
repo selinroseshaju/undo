@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#eef5fc"/>
+  <circle cx="160" cy="88" r="64" fill="#ffffff" stroke="#dce7f2" stroke-width="3"/>
+  <circle cx="160" cy="88" r="46" fill="#fefce8"/>
+  <path d="M126 88 Q144 62 162 84 Q146 106 126 88 Z" fill="#f59e0b"/>
+  <circle cx="176" cy="78" r="10" fill="#fde047" stroke="#eab308" stroke-width="1.5"/>
+  <circle cx="182" cy="98" r="10" fill="#fde047" stroke="#eab308" stroke-width="1.5"/>
+  <circle cx="158" cy="104" r="9" fill="#fde047" stroke="#eab308" stroke-width="1.5"/>
+  <text x="160" y="168" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#334155">Fresh Mango / Banana Bowl</text>
+</svg>

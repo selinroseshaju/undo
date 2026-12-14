@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: undo
+      POSTGRES_PASSWORD: undo_password
+      POSTGRES_DB: undo_health
+    ports:
+      - "5432:5432"
+    volumes:
+      - undo_pgdata:/var/lib/postgresql/data
+
+volumes:
+  undo_pgdata:

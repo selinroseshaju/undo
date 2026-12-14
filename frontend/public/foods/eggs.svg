@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#eef5fc"/>
+  <circle cx="160" cy="88" r="64" fill="#ffffff" stroke="#dce7f2" stroke-width="3"/>
+  <ellipse cx="136" cy="84" rx="22" ry="17" fill="#fffdf7" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="136" cy="84" r="9" fill="#f59e0b"/>
+  <ellipse cx="182" cy="92" rx="22" ry="17" fill="#fffdf7" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="182" cy="92" r="9" fill="#f59e0b"/>
+  <path d="M126 116 Q160 128 194 114" stroke="#65a30d" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <text x="160" y="168" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#334155">Boiled Eggs &amp; Greens</text>
+</svg>

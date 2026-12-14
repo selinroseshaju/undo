@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --undo-bg: #f2f6fa;
+    --undo-surface: #ffffff;
+    --undo-text: #111315;
+    --undo-lime: #8ca91e;
+    --undo-blue: #3b9ae8;
+    --undo-ink: #0f1115;
+  }
+
+  .dark {
+    --undo-bg: #0c1218;
+    --undo-surface: #141c24;
+    --undo-text: #f3f6f9;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--undo-bg);
+    color: var(--undo-text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  html.large-text {
+    font-size: 18px;
+  }
+}
+
+.font-editorial {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.undo-card {
+  @apply rounded-[26px] border border-slate-200/70 bg-white shadow-[0_8px_30px_rgba(15,23,42,0.04)] transition-all dark:border-slate-700/50 dark:bg-[#141c24];
+}
+
+.undo-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#0f1115] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#23272f] focus:outline-none focus:ring-2 focus:ring-[#3b9ae8] focus:ring-offset-2 disabled:opacity-50 dark:bg-[#8ca91e] dark:text-[#0f1115] dark:hover:bg-[#9dbb26];
+}
+
+.undo-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-[#111315] shadow-xs transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-[#3b9ae8] disabled:opacity-50 dark:border-slate-700 dark:bg-[#1c2630] dark:text-slate-100 dark:hover:bg-slate-800;
+}
+
+.undo-input {
+  @apply w-full rounded-2xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:border-[#3b9ae8] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#3b9ae8]/20 dark:border-slate-700 dark:bg-[#0f161d] dark:text-slate-100;
+}
